@@ -1,0 +1,11 @@
+{
+    "type": "Block",
+    "children": [
+        {
+            "type": "Display",
+            "text": "饮食"
+        },
+        "tab/food",
+        "tab/drink"
+    ]
+}

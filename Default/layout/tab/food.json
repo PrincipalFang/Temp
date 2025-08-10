@@ -1,0 +1,9 @@
+{
+    "type": "Tab",
+    "children": [
+        {
+            "type": "Display",
+            "text": "食物"
+        }
+    ]
+}
